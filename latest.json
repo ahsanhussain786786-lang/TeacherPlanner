@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "file": "packs/teacher-planner-1.4.5.tpp",
-  "sig": "wpMb2_YHTjB42tZQa8SCNJ-a2sPWrfRNgvdyaZOwGvnfJr2Z7ZQ3DAxGiy3wra9rkFNs0ccIeAHl1qZ9jF_-mQ",
-  "size": 1211426,
-  "sha256": "9d54df7fa99101ddc668b3a9869f7dba0b39de769e1d1f2ede0631c4b4818d42",
+  "version": "1.4.6",
+  "file": "packs/teacher-planner-1.4.6.tpp",
+  "sig": "6-8kYba527c7mjLInI1-JaJxXQJMtR2DKMS9qKcuZjq_57H88RzQrd33jXUWkOJCN6muyNDQ9W2WkcJ1KJ8dtw",
+  "size": 1213911,
+  "sha256": "90c946c3c75b79fb898a4e20c62b5bf887519a90891f1f88eedafa96d5941f12",
   "minShell": "1.1.0",
-  "notes": "Report comments rebuilt as a PRIDE comment writer for any subject: drafted from your mark sheets (topic grades, mock, target, progress), homework and behaviour; quick profiles, PRIDE levels, targets, another version, length meter; class settings per subject. Fill the iSAMS report template with comments, Perseverance and Engagement in one click.",
+  "notes": "Report comments: He or She only (taken from the mark sheet, or you choose). Course-specific topics and targets for IGCSE ICT, Edexcel IGCSE Computer Science, A Level 9618 and Years 7–9, with practical-skills targets and a sentence about practical work.",
   "released": "2026-11-29",
   "installerUrl": ""
 }
