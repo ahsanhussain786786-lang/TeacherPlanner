@@ -1,11 +1,11 @@
 {
-  "version": "1.5.7",
-  "file": "packs/teacher-planner-1.5.7.tpp",
-  "sig": "VRmJlW8QnsaLI8a3IxFxKX2-Dxx9kF4WWtQb-RTce0tsO-fZNC0ks9YzqSKfjJ854byvEynN5rdkGDsMy03VSA",
-  "size": 1344958,
-  "sha256": "931349daf83958c1c9f48dee2c971c40e9d5c07071342638295cd7c3ff31cecc",
+  "version": "1.5.8",
+  "file": "packs/teacher-planner-1.5.8.tpp",
+  "sig": "HtIK5Kp4pp-MeQ86k2O48wIeGuNUUR327lFIKHNj8woTtmlgdiR33m7ANTfadFEALj9nep460O7HbSple_mdTA",
+  "size": 1346779,
+  "sha256": "9a1a05c41b8962bee1be65f3627604a17c06718a5a746c43a611f5eb118bee56",
   "minShell": "1.1.0",
-  "notes": "Get photos from iSAMS: one button opens iSAMS, you sign in, and the planner fetches every class you teach (form groups included) with the Pupil Photo Gallery and imports the photos. Pages saved straight from iSAMS import too.",
+  "notes": "Get photos from iSAMS: the sign-in window now comes to the front and stays on top until you have signed in",
   "released": "2026-11-30",
   "installerUrl": ""
 }
