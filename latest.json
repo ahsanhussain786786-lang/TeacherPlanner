@@ -1,11 +1,11 @@
 {
-  "version": "1.5.6",
-  "file": "packs/teacher-planner-1.5.6.tpp",
-  "sig": "ZUhZR1Qm4SSixpVCcYmi4NXrReaC22DyMXLTPwlnwmijolgA5xa5Wh_owF_qLq-ccwTEIxidgBDIf48mORWRlA",
-  "size": 1337192,
-  "sha256": "b389751b2cae46af19f7e3b38c1d03a030beb4854f46258eac8f44d3d8535922",
+  "version": "1.5.7",
+  "file": "packs/teacher-planner-1.5.7.tpp",
+  "sig": "VRmJlW8QnsaLI8a3IxFxKX2-Dxx9kF4WWtQb-RTce0tsO-fZNC0ks9YzqSKfjJ854byvEynN5rdkGDsMy03VSA",
+  "size": 1344958,
+  "sha256": "931349daf83958c1c9f48dee2c971c40e9d5c07071342638295cd7c3ff31cecc",
   "minShell": "1.1.0",
-  "notes": "Class lists straight from the iSAMS Set Lists PDF (Settings > Class lists from iSAMS), including form lists - the Form group uses 12H/FORM and 13H/FORM; Birthdays on Today for your classes and form group (today and the coming week); form group birthdays and details from iSAMS",
+  "notes": "Get photos from iSAMS: one button opens iSAMS, you sign in, and the planner fetches every class you teach (form groups included) with the Pupil Photo Gallery and imports the photos. Pages saved straight from iSAMS import too.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
