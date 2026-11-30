@@ -1,11 +1,11 @@
 {
-  "version": "1.4.8",
-  "file": "packs/teacher-planner-1.4.8.tpp",
-  "sig": "fvlyqT9DCVcQgTR05gK2adblMkSla7SiCcrRGrDK_4VFVgr1mXNIZ2EJXWwlD0rRuwY5PmhCVkXHkzmHqnCieQ",
-  "size": 1214895,
-  "sha256": "b0c09fed98d57ed903f2b9372476a44cbfc0d96e966212c69105644e5876cb20",
+  "version": "1.4.9",
+  "file": "packs/teacher-planner-1.4.9.tpp",
+  "sig": "Us82YqlBElcmuyKEbSetYOV5b0loWv_zJuNuzs57mWlP_6j7Q6OKy8DKyXQ2NM7EGcn_gpQsf-k93XtT9pDLeQ",
+  "size": 1222624,
+  "sha256": "015ef1d82db6addeb25a3b93da9aba2f1cd8a4959ad252e89f51e027cae592c9",
   "minShell": "1.1.0",
-  "notes": "Mark sheets are read again after every update, so fixes to how they are read show straight away.",
+  "notes": "Quick search (Ctrl+K or /): jump to any page, class, student, task, note or school event. Polish: readable class badge on Today, seating desks no longer clip the target/current line, tidier class page buttons, no minimise arrows on clickable tiles, small wording fixes.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
