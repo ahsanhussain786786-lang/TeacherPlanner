@@ -1,11 +1,11 @@
 {
-  "version": "1.6.2",
-  "file": "packs/teacher-planner-1.6.2.tpp",
-  "sig": "-jxazxHgGOWI5JS-UppssELJzo0Kwx20lSFefym3aebtLg0P1svv17buvzJBnKtvEWU_eFXZboiz5eoLTFtjrQ",
-  "size": 1369862,
-  "sha256": "bd7a58e35a765bc31cdee5b98549d25481712656867a87f6f34b8b07e4b4e5a5",
+  "version": "1.6.3",
+  "file": "packs/teacher-planner-1.6.3.tpp",
+  "sig": "s2-Y0wDjDm0cGIOSaL9M3N1Uhra7fLBhGrTc51FTdLl8g_Kdz50vin9MV_E_s6e5lqvARK1GIQ4K8f4hVZlZTA",
+  "size": 1367671,
+  "sha256": "f6502ebf9dc26b5d2fdc49fa4a4c6fdc2127359dd846d36d59cf7d1264671779",
   "minShell": "1.1.0",
-  "notes": "KS3 grades use the school scale everywhere (5 Exemplary, 4 Surpassing, 3 Proficient, 2 Growing, 1 Beginning; short forms on seating desks). Latest data entry from iSAMS for every subject (latest DD grade, engagement, perseverance, target) on parents' evening appointments, student pages and tutee pages, with your subject first.",
+  "notes": "Update from iSAMS is quicker: the iSAMS window hides as soon as you are signed in, and each student's latest data entries are read once a day (first update or the background refresh), faster than before.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
