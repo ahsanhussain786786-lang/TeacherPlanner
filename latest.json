@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "file": "packs/teacher-planner-1.6.0.tpp",
-  "sig": "W3MZbnS34-iBdQogeopGjW9hO7SK7Itl26Y0lQJtsEpzmmM68TmAtF1DWU4Eu1Fm0jrAfbM_tbvxRo8dxxihdg",
-  "size": 1356661,
-  "sha256": "7f6f684f3242b3f282d1c8ec3eac1953906a9aa7f090da1dc09ad4aa8ef1c86c",
+  "version": "1.6.1",
+  "file": "packs/teacher-planner-1.6.1.tpp",
+  "sig": "9DR4uPWqA_S3GmlOFaX0JE7A6uwUlzQ5ZQg9FNYXCNRItLi-iLBlV-2sfR9mUCBRxuh0Dg-Mx-L39x7t7TRATQ",
+  "size": 1366075,
+  "sha256": "57c3f01f3353bd83e7b2013c21648651dae8d8fcf8c0d789a729315a41b9ab3d",
   "minShell": "1.1.0",
-  "notes": "Attendance from iSAMS: 'Update from iSAMS' now also brings this year's attendance (present %, lates, authorised and unauthorised absence) for your classes and form - shown on student pages, as a column on class pages, and on the Form group with the form average and an attendance concerns list. Student pages for every student, Back button, minimise for pop-ups (1.5.9). Outlook tasks on the Tasks page open in Outlook and can be hidden; ones that look like email text are marked.",
+  "notes": "Pastoral: form-time register (tap present/late/absent), merits for tutees, a Needs attention list (attendance, lates, form-time absences, negative points, follow-ups), printable one-page student summary. From iSAMS: Reward & Conduct points on student pages and the Form group, today's Daily Bulletin on Today, and a quiet daily refresh of attendance, points and the bulletin using your saved iSAMS sign-in. Form follow-ups on Today.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
