@@ -1,11 +1,11 @@
 {
-  "version": "1.4.9",
-  "file": "packs/teacher-planner-1.4.9.tpp",
-  "sig": "Us82YqlBElcmuyKEbSetYOV5b0loWv_zJuNuzs57mWlP_6j7Q6OKy8DKyXQ2NM7EGcn_gpQsf-k93XtT9pDLeQ",
-  "size": 1222624,
-  "sha256": "015ef1d82db6addeb25a3b93da9aba2f1cd8a4959ad252e89f51e027cae592c9",
+  "version": "1.5.0",
+  "file": "packs/teacher-planner-1.5.0.tpp",
+  "sig": "46MZrTXD-N4OqrWI2GJ6GyfDQ-xbcAJIKMl2DVGrrmaIOexL25VdR7nMZ7Xa57s94COP_L6fhiFzwN_ZtLNBlg",
+  "size": 1256687,
+  "sha256": "afb47cb2b548b278df30851e8998deeb45291a197ad37954261c892264d5d763",
   "minShell": "1.1.0",
-  "notes": "Quick search (Ctrl+K or /): jump to any page, class, student, task, note or school event. Polish: readable class badge on Today, seating desks no longer clip the target/current line, tidier class page buttons, no minimise arrows on clickable tiles, small wording fixes.",
+  "notes": "New: student alerts on Today, lesson templates, year outline (drag units, dates shift), rubrics, quick search (Ctrl+K). Seating: furniture (cupboard, sink, door, benches…), round tables, table groups, lab benches and 11 ready-made room layouts (horseshoe, rows, groups, exam, lab, computer room…), all saved to PowerPoint. Fixes: four name/text boxes that did nothing in the desktop app, and small display glitches.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
