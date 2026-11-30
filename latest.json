@@ -1,11 +1,11 @@
 {
-  "version": "1.5.3",
-  "file": "packs/teacher-planner-1.5.3.tpp",
-  "sig": "A3btSjST0n8h4CIYXQsXBIbx3mBd90-Ng0GTOU8YQfaf3WJtgiQV2P74DyyAtgzKJUXvIpWioH21sCamsVQhig",
-  "size": 1296714,
-  "sha256": "b75ef5a07c670dd0ef0ddf51f17e6dbbc25c4333b3af936d8739cd1b739d44d6",
+  "version": "1.5.4",
+  "file": "packs/teacher-planner-1.5.4.tpp",
+  "sig": "H5RMatUgv-NRG9T-D9Z1OAMIO8XJkXc7nBl1ZmXkLO-i5K32cPLWaww45FGUqpoBw5Scp8XT0Gxe8OflS7PVZQ",
+  "size": 1299935,
+  "sha256": "88c56578aafa53c1eb71ee0187ebdaea0d574bb3ec2a5de69bcdd006d48dd86a",
   "minShell": "1.1.0",
-  "notes": "Mark sheets: Add test (name, out of, grade boundaries) straight into the tracker; Enter marks in the app (saved to the Excel tracker, Enter moves down, paste a column from Excel, out-of-range marks refused); edit grade boundaries; create a blank mark sheet for a class with its students filled in; missing marks highlighted",
+  "notes": "Mark sheets: changes no longer get stuck on trackers synced from SharePoint/OneDrive (Excel works on a local copy and puts it back), and a stuck hidden Excel is always closed so the tracker never stays locked",
   "released": "2026-11-30",
   "installerUrl": ""
 }
