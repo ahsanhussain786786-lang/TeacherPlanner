@@ -1,11 +1,11 @@
 {
-  "version": "1.5.4",
-  "file": "packs/teacher-planner-1.5.4.tpp",
-  "sig": "H5RMatUgv-NRG9T-D9Z1OAMIO8XJkXc7nBl1ZmXkLO-i5K32cPLWaww45FGUqpoBw5Scp8XT0Gxe8OflS7PVZQ",
-  "size": 1299935,
-  "sha256": "88c56578aafa53c1eb71ee0187ebdaea0d574bb3ec2a5de69bcdd006d48dd86a",
+  "version": "1.5.5",
+  "file": "packs/teacher-planner-1.5.5.tpp",
+  "sig": "iLIK4dw_hMvdzEUOmBS1z9lYlWdsqWj1VClWrdVHY6UyS6sH-_OO5ObaIjjjnlU6Gv5JkkvFKN6u_7yI6_7k6w",
+  "size": 1334362,
+  "sha256": "82c30af585172c6ce7250c2609a460211034caeb912d8b239971e3d5048366c1",
   "minShell": "1.1.0",
-  "notes": "Mark sheets: changes no longer get stuck on trackers synced from SharePoint/OneDrive (Excel works on a local copy and puts it back), and a stuck hidden Excel is always closed so the tracker never stays locked",
+  "notes": "Form group (Pastoral): your tutor group with photos, birthdays, private pastoral notes with follow-ups and a name quiz. Student photos imported from the iSAMS Lists Wizard (Pupil Photo Gallery, saved as a web page or printed to PDF): shown on student profiles, on seating plans (Photos switch) and at parents' evening; hidden while presenting. Fix: notes in a student's profile now save.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
