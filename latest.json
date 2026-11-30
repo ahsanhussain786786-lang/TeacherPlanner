@@ -1,11 +1,11 @@
 {
-  "version": "1.4.7",
-  "file": "packs/teacher-planner-1.4.7.tpp",
-  "sig": "j94LheUr-0xrixyT1UDgrn-b6F1sg8n58K9f-jPfVYdkhUdEtuVLZzM114eU72Fparow6DhGwMtCusQhoHIGfQ",
-  "size": 1215114,
-  "sha256": "b99850d58b8db4e13b705a44a0cc44feb4d0b6046d87d43e9b40608c8e530160",
+  "version": "1.4.8",
+  "file": "packs/teacher-planner-1.4.8.tpp",
+  "sig": "fvlyqT9DCVcQgTR05gK2adblMkSla7SiCcrRGrDK_4VFVgr1mXNIZ2EJXWwlD0rRuwY5PmhCVkXHkzmHqnCieQ",
+  "size": 1214895,
+  "sha256": "b0c09fed98d57ed903f2b9372476a44cbfc0d96e966212c69105644e5876cb20",
   "minShell": "1.1.0",
-  "notes": "Mark sheets: an assessment followed by a block without a max-marks heading (e.g. Year 12 Communication) now shows its own %, grade and progress.",
+  "notes": "Mark sheets are read again after every update, so fixes to how they are read show straight away.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
