@@ -1,11 +1,11 @@
 {
-  "version": "1.5.9",
-  "file": "packs/teacher-planner-1.5.9.tpp",
-  "sig": "0mNRYXN98Ey9-1BpbMRr3DgP9yZojbdPXI_NH8brOwTj-FkJzhsCQ4OvboXNkDHTQ7QwCc3MkuIlS6Qlo3f-Pg",
-  "size": 1349368,
-  "sha256": "ca22c21f3d30ec3489305541b7bf0d92778b743641f37e827b82271c0b072177",
+  "version": "1.6.0",
+  "file": "packs/teacher-planner-1.6.0.tpp",
+  "sig": "W3MZbnS34-iBdQogeopGjW9hO7SK7Itl26Y0lQJtsEpzmmM68TmAtF1DWU4Eu1Fm0jrAfbM_tbvxRo8dxxihdg",
+  "size": 1356661,
+  "sha256": "7f6f684f3242b3f282d1c8ec3eac1953906a9aa7f090da1dc09ad4aa8ef1c86c",
   "minShell": "1.1.0",
-  "notes": "Student page: click any student anywhere (class lists, mark sheets, seating, form group, birthdays, parents' evening, search) to open their own page with photo, details, marks, behaviour, notes and pastoral notes. Back button on every page (Alt+Left). Pop-up windows can be minimised to a tab at the bottom and reopened. Fix: clicking students in class lists did nothing for some mark sheets.",
+  "notes": "Attendance from iSAMS: 'Update from iSAMS' now also brings this year's attendance (present %, lates, authorised and unauthorised absence) for your classes and form - shown on student pages, as a column on class pages, and on the Form group with the form average and an attendance concerns list. Student pages for every student, Back button, minimise for pop-ups (1.5.9). Outlook tasks on the Tasks page open in Outlook and can be hidden; ones that look like email text are marked.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
