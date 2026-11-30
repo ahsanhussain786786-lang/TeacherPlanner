@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "file": "packs/teacher-planner-1.5.1.tpp",
-  "sig": "-vEanIIYiUlWajTwI7xF3sFJ4ht9Mm9_1jHAaDvk9O0t8FnXyH-tvHLQkprSlhwNJ785kNq284UNlD6ZWNsOYA",
-  "size": 1267695,
-  "sha256": "fbfbc394127df586087cab4176cb92d89df6d116724fd930290101686d573bef",
+  "version": "1.5.2",
+  "file": "packs/teacher-planner-1.5.2.tpp",
+  "sig": "QFkUhkgXf-QbsDXHyZeb5zgnvfKZKpwAZRpW0Yg41DvUKLgcL5czpx-N3JdML3yHixqrt-BkihfoTzbJNCr-Vw",
+  "size": 1269965,
+  "sha256": "aa77518f0176323a9ed4cbd8a7723af17337860472184dc59c6307b3b0b3d8ed",
   "minShell": "1.1.0",
-  "notes": "Done / Carry over on lessons (unfinished work moves to the class's next lesson). Quick Capture in Ctrl+K: 'task: …', 'note: …', '8E tomorrow: topic'. A4 Day sheet on the daily planner. Next 3 weeks runway on each class page. Whole-class award (class page and seating plan).",
+  "notes": "A fresh look: clearer page titles, a welcome banner on Today, colour-coded summary tiles with large numbers, a tidier sidebar with a clear current page, softer cards and shadows, refined buttons, tags and tables, thin scrollbars, and matching dark mode.",
   "released": "2026-11-30",
   "installerUrl": ""
 }
