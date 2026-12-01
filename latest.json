@@ -1,11 +1,11 @@
 {
-  "version": "1.6.3",
-  "file": "packs/teacher-planner-1.6.3.tpp",
-  "sig": "s2-Y0wDjDm0cGIOSaL9M3N1Uhra7fLBhGrTc51FTdLl8g_Kdz50vin9MV_E_s6e5lqvARK1GIQ4K8f4hVZlZTA",
-  "size": 1367671,
-  "sha256": "f6502ebf9dc26b5d2fdc49fa4a4c6fdc2127359dd846d36d59cf7d1264671779",
+  "version": "1.6.4",
+  "file": "packs/teacher-planner-1.6.4.tpp",
+  "sig": "xRCj4IZEUJb_n3qJwu7wkOPEvL3rdPlyOk48rYRm0dXgkgn5Px9szKhTdaiD9GEe8k8dL2gTeHRiRENzxAbleQ",
+  "size": 1371802,
+  "sha256": "1956cd680220c804f550682fc69234130110cfb043e1cee3aa499ea53bd7eaa7",
   "minShell": "1.1.0",
-  "notes": "Update from iSAMS is quicker: the iSAMS window hides as soon as you are signed in, and each student's latest data entries are read once a day (first update or the background refresh), faster than before.",
-  "released": "2026-11-30",
+  "notes": "Fix: class pages (and possibly other pages) could crash with 'is not a function or its return value is not iterable' - two of the app's protected script files clashed. Every file now has its own names, with a check at build time.",
+  "released": "2026-12-01",
   "installerUrl": ""
 }
