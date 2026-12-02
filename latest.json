@@ -1,11 +1,11 @@
 {
-  "version": "1.6.5",
-  "file": "packs/teacher-planner-1.6.5.tpp",
-  "sig": "ckQPEW6Y3w_1ZswWxavHD8ejtcWViQDUXLCV2fR_rersS8aku1iFjujSCbuuYVPV-vNfHdJK3AysOJCfOMTBrA",
-  "size": 1374252,
-  "sha256": "33c4c9c3ea27f218d281dc141e66a8e4e820809dff51fa3ebf46f095ebe7629e",
+  "version": "1.6.6",
+  "file": "packs/teacher-planner-1.6.6.tpp",
+  "sig": "uRnup71cGZ1fTsessN6CQAIZ1i3glRzJtXjxyVHZ1PeRgnDqoOrWggYBfnHFyddoyJIDrwFLI2Bpr6zGmF8Ztg",
+  "size": 1372971,
+  "sha256": "583850d1db90f7cbdd91b67dba78f12049634227f2ecb6acb0f320b40ac50c09",
   "minShell": "1.1.0",
-  "notes": "Latest iSAMS data entries now show only your subjects (the ones you teach plus Computing, Computer Science and ICT); other subjects are minimised under 'Other subjects'. Also shown on the Report comments page for each student.",
-  "released": "2026-12-01",
+  "notes": "Fix: the Parents' evening page crashed ('Cannot read properties of undefined (reading localeCompare)') when an appointment or break had no time, e.g. a booking Outlook gave no start time. It now opens, with that appointment at the top.",
+  "released": "2026-12-02",
   "installerUrl": ""
 }
