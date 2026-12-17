@@ -1,11 +1,11 @@
 {
-  "version": "1.6.8",
-  "file": "packs/teacher-planner-1.6.8.tpp",
-  "sig": "vdC-wWeGvQFSLDXie3J4caw7uCoMlvX_2mxATatdH9YswSCRvRVX2BD_b8Pn-pm2RuX7bcwPRVl3w03z7XknFg",
-  "size": 1618873,
-  "sha256": "9e744d16fdf59918f92a61070e50c984b685ad9a08e56e7fe44b30705202f378",
+  "version": "1.6.9",
+  "file": "packs/teacher-planner-1.6.9.tpp",
+  "sig": "vlmvIwl-MM3k0XZ8hLqUnd9dj5CD0CxRO2kbM_2rPH3bMNgj2p9e5VJvjnq3cFdwDGgyUcc_dy_vLLvbbEI94Q",
+  "size": 1619240,
+  "sha256": "c529c47082c9d93f508bb103560699c6f187ef10633ab3d95a07787f8c59ece1",
   "minShell": "1.1.0",
-  "notes": "AI features (AI marking and the new AI report writer) now only appear on licences that are allowed them. When making a licence code, tick 'Allow AI features' to include them. Report writer: optional AI drafting in your own style.",
+  "notes": "AI marking: fixed marked scripts sometimes losing their marks when several are marked at once.",
   "released": "2026-12-17",
   "installerUrl": ""
 }
