@@ -1,11 +1,11 @@
 {
-  "version": "1.6.6",
-  "file": "packs/teacher-planner-1.6.6.tpp",
-  "sig": "uRnup71cGZ1fTsessN6CQAIZ1i3glRzJtXjxyVHZ1PeRgnDqoOrWggYBfnHFyddoyJIDrwFLI2Bpr6zGmF8Ztg",
-  "size": 1372971,
-  "sha256": "583850d1db90f7cbdd91b67dba78f12049634227f2ecb6acb0f320b40ac50c09",
+  "version": "1.6.7",
+  "file": "packs/teacher-planner-1.6.7.tpp",
+  "sig": "os6uMg_QVEJzTCh6zz04y0p-x-Vzyw5BW42p-qpaQgTn782w3B0-iwYwJ7A9V-oGENbYuFWa3uWpYHi-bTMn1w",
+  "size": 1597363,
+  "sha256": "fc12f7294554322a8f3c40041a269d2f77ff50fc87e674a1ad52aec09eda79d0",
   "minShell": "1.1.0",
-  "notes": "Fix: the Parents' evening page crashed ('Cannot read properties of undefined (reading localeCompare)') when an appointment or break had no time, e.g. a booking Outlook gave no start time. It now opens, with that appointment at the top.",
-  "released": "2026-12-02",
+  "notes": "New: AI marking (sidebar, under Rubrics). Upload students' scripts and a mark scheme; Claude marks each part with a reason, the scheme points met, and feedback. You check every mark (agree / disagree / fix the reading), and it learns from your corrections and rules. Needs your own Anthropic API key in AI marking > Settings.",
+  "released": "2026-12-17",
   "installerUrl": ""
 }
