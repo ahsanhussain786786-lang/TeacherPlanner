@@ -1,11 +1,11 @@
 {
-  "version": "1.6.9",
-  "file": "packs/teacher-planner-1.6.9.tpp",
-  "sig": "vlmvIwl-MM3k0XZ8hLqUnd9dj5CD0CxRO2kbM_2rPH3bMNgj2p9e5VJvjnq3cFdwDGgyUcc_dy_vLLvbbEI94Q",
-  "size": 1619240,
-  "sha256": "c529c47082c9d93f508bb103560699c6f187ef10633ab3d95a07787f8c59ece1",
+  "version": "1.6.10",
+  "file": "packs/teacher-planner-1.6.10.tpp",
+  "sig": "PJ54Y8eIBky6Cg3WkaeuHQKmPVBi4uyfh9gT1xPztBuAi1Ztv2IAgMjQ3JYuSYdDH7Gpo91BX4eSINBVhPpgVw",
+  "size": 1618919,
+  "sha256": "f549782c25d29bf6582ff13b2e3208c085d93026879fc0d1f352d2a35a01c6ae",
   "minShell": "1.1.0",
-  "notes": "AI marking: fixed marked scripts sometimes losing their marks when several are marked at once.",
+  "notes": "AI marking has a new look: check each answer with the script and the mark side by side, zoomed to the answer; one click to agree or give a mark; class shown as cards with progress and a 'Next to check' button; clearer home page.",
   "released": "2026-12-17",
   "installerUrl": ""
 }
