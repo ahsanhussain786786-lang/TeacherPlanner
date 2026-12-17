@@ -1,11 +1,11 @@
 {
-  "version": "1.6.7",
-  "file": "packs/teacher-planner-1.6.7.tpp",
-  "sig": "os6uMg_QVEJzTCh6zz04y0p-x-Vzyw5BW42p-qpaQgTn782w3B0-iwYwJ7A9V-oGENbYuFWa3uWpYHi-bTMn1w",
-  "size": 1597363,
-  "sha256": "fc12f7294554322a8f3c40041a269d2f77ff50fc87e674a1ad52aec09eda79d0",
+  "version": "1.6.8",
+  "file": "packs/teacher-planner-1.6.8.tpp",
+  "sig": "vdC-wWeGvQFSLDXie3J4caw7uCoMlvX_2mxATatdH9YswSCRvRVX2BD_b8Pn-pm2RuX7bcwPRVl3w03z7XknFg",
+  "size": 1618873,
+  "sha256": "9e744d16fdf59918f92a61070e50c984b685ad9a08e56e7fe44b30705202f378",
   "minShell": "1.1.0",
-  "notes": "New: AI marking (sidebar, under Rubrics). Upload students' scripts and a mark scheme; Claude marks each part with a reason, the scheme points met, and feedback. You check every mark (agree / disagree / fix the reading), and it learns from your corrections and rules. Needs your own Anthropic API key in AI marking > Settings.",
+  "notes": "AI features (AI marking and the new AI report writer) now only appear on licences that are allowed them. When making a licence code, tick 'Allow AI features' to include them. Report writer: optional AI drafting in your own style.",
   "released": "2026-12-17",
   "installerUrl": ""
 }
